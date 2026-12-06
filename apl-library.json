@@ -1,0 +1,20 @@
+{
+  "name": "slack_cli_hooks",
+  "package": "slack_cli_hooks",
+  "version": "1.0.0",
+  "title": "مكتبة slack_cli_hooks — مكتبة slack_cli_hooks للغة APL للغة APL",
+  "description": "مكتبة slack_cli_hooks للغة APL. كلمات عربية للغة APL تلف حزمة slack_cli_hooks.",
+  "entry": "slack_cli_hooks_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "slack_cli_hooks"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "slack_cli_hooks"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-slack_cli_hooks"
+}
