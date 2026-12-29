@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة slack_cli_hooks للغة APL
 
 مكتبة slack_cli_hooks للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `slack_cli_hooks`.
